@@ -269,7 +269,7 @@ namespace A3D
                             }
 
                             arcMesh.IndexData = consolidatedMesh.Indices.ToArray();
-                            arcMesh.IndexElementSize = IndexElementSize.ThirtyTwoBits;
+                            arcMesh.IndexElementSize = IndexElementSize.SixteenBits;
 
                             arcMesh.Surfaces = new Surface[consolidatedMesh.Triangles.Count];
 
