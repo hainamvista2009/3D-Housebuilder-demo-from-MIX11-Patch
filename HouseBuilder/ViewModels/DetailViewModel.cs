@@ -8,7 +8,7 @@ using System.Windows.Input;
 using System.Windows.Shapes;
 using Microsoft.Xna.Framework;
 using A3D;
-using Microsoft.Xna.Framework.Silverlight;
+using System.Windows.Graphics;
 using Microsoft.Xna.Framework.Graphics;
 using System.ComponentModel.DataAnnotations;
 
