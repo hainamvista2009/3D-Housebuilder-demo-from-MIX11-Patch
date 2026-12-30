@@ -10,7 +10,7 @@ using System.Windows.Media.Animation;
 using System.Windows.Shapes;
 using A3D;
 using System.Xml.Linq;
-using Microsoft.Xna.Framework.Silverlight;
+using System.Windows.Graphics;
 using Microsoft.Xna.Framework.Graphics;
 using System.Threading;
 
