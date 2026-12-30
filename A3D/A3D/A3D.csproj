@@ -50,6 +50,9 @@
     <Reference Include="Microsoft.Xna.Framework.Math">
       <HintPath>..\..\Lib\Microsoft.Xna.Framework.Math.dll</HintPath>
     </Reference>
+    <Reference Include="Microsoft.Xna.Framework" />
+    <Reference Include="Microsoft.Xna.Framework.Graphics" />
+    <Reference Include="Microsoft.Xna.Framework.Graphics.Shaders" />
     <Reference Include="mscorlib" />
     <Reference Include="System.Windows" />
     <Reference Include="system" />
