@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>E</author>
+      <authoring_tool>OpenCOLLADA2011 x64</authoring_tool>
+      <comments>
+			ColladaMaya export options: 
+			bakeTransforms=1;relativePaths=1;copyTextures=1;exportTriangles=1;exportCgfxFileReferences=1;
+			isSampling=0;curveConstrainSampling=0;removeStaticCurves=1;exportPolygonMeshes=1;exportLights=1;
+			exportCameras=1;exportJointsAndSkin=1;exportAnimations=1;exportInvisibleNodes=0;exportDefaultCameras=0;
+			exportTexCoords=1;exportNormals=1;exportNormalsPerVertex=1;exportVertexColors=1;exportVertexColorsPerVertex=1;
+			exportTexTangents=0;exportTangents=0;exportReferencedMaterials=0;exportMaterialsOnly=0;
+			exportXRefs=1;dereferenceXRefs=1;exportCameraAsLookat=0;cameraXFov=0;cameraYFov=1;doublePrecision=0
+		</comments>
+      <source_data>file:///Users/E/Documents/maya/projects/default/scenes/houseTall.mb</source_data>
+    </contributor>
+    <created>2011-03-26T13:11:18</created>
+    <modified>2011-03-26T13:11:18</modified>
+    <unit name="centimeter" meter="0.01"/>
+    <up_axis>Y_UP</up_axis>
+  </asset>
+  <library_materials>
+    <material id="lambert1" name="lambert1">
+      <instance_effect url="#lambert1-fx"/>
+    </material>
+    <material id="lambert2" name="lambert2">
+      <instance_effect url="#lambert2-fx"/>
+    </material>
+    <material id="lambert3" name="lambert3">
+      <instance_effect url="#lambert3-fx"/>
+    </material>
+    <material id="lambert4" name="lambert4">
+      <instance_effect url="#lambert4-fx"/>
+    </material>
+    <material id="lambert5" name="lambert5">
+      <instance_effect url="#lambert5-fx"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="lambert1-fx">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.4 0.4 0.4 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert2-fx">
+      <profile_COMMON>
+        <newparam sid="file1-surface">
+          <surface type="2D">
+            <init_from>file1</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="file1-sampler">
+          <sampler2D>
+            <source>file1-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="file1-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </diffuse>
+            <transparent opaque="A_ONE">
+              <texture texture="file1-sampler" texcoord="TEX1">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert3-fx">
+      <profile_COMMON>
+        <newparam sid="file2-surface">
+          <surface type="2D">
+            <init_from>file2</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="file2-sampler">
+          <sampler2D>
+            <source>file2-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="file2-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </diffuse>
+            <transparent opaque="A_ONE">
+              <texture texture="file2-sampler" texcoord="TEX1">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert4-fx">
+      <profile_COMMON>
+        <newparam sid="file3-surface">
+          <surface type="2D">
+            <init_from>file3</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="file3-sampler">
+          <sampler2D>
+            <source>file3-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="file3-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert5-fx">
+      <profile_COMMON>
+        <newparam sid="file4-surface">
+          <surface type="2D">
+            <init_from>file4</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="file4-sampler">
+          <sampler2D>
+            <source>file4-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="file4-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images>
+    <image id="file3" name="file3">
+      <init_from>./HouseTall-initialShadingGroup-pCube1.jpg</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>file3</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+    <image id="file4" name="file4">
+      <init_from>./HouseTall-initialShadingGroup-polySurface2.jpg</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>file4</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+    <image id="file1" name="file1">
+      <init_from>./HouseTallWalls.png</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>file1</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+    <image id="file2" name="file2">
+      <init_from>./polySurface2NoShadow.png</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>file2</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+  </library_images>
+  <library_geometries>
+    <geometry id="pCubeShape1" name="pCubeShape1">
+      <mesh>
+        <source id="pCubeShape1-positions" name="pCubeShape1-positions">
+          <float_array id="pCubeShape1-positions-array" count="24">-0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape1-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape1-normals" name="pCubeShape1-normals">
+          <float_array id="pCubeShape1-normals-array" count="72">0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape1-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape1-map1" name="pCubeShape1-map1">
+          <float_array id="pCubeShape1-map1-array" count="48">0.3387049 0.001992129 0.6681839 0.001992129 0.6681839 0.3314712 0.3387049 0.3314712 0.3387049 0.9980077 0.3387049 0.6685288 0.6681837 0.6685288 0.6681837 0.9980077 0.001890401 0.001992129 0.3313695 0.001992129 0.3313695 0.3314726 0.001890401 0.3314726 0.6176594 0.3352589 0.9471385 0.3352589 0.9471385 0.6647379 0.6176594 0.6647379 0.2823583 0.335262 0.6118371 0.335262 0.6118371 0.6647411 0.2823583 0.6647411 0.001890401 0.668529 0.3313695 0.668529 0.3313695 0.9980081 0.001890401 0.9980081</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape1-map1-array" count="24" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape1-vertices" name="pCubeShape1-vertices">
+          <input semantic="POSITION" source="#pCubeShape1-positions"/>
+        </vertices>
+        <triangles material="lambert4SG" count="12">
+          <input semantic="VERTEX" source="#pCubeShape1-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape1-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape1-map1" offset="2" set="0"/>
+          <p>0 0 0 1 1 1 2 3 3 2 3 3 1 1 1 3 2 2 2 4 4 3 5 5 4 7 7 4 7 7 3 5 5 5 6 6 4 8 8 5 9 9 6 11 11 6 11 11 5 9 9 7 10 10 6 12 12 7 13 13 0 15 15 0 15 15 7 13 13 1 14 14 1 16 16 7 17 17 3 19 19 3 19 19 7 17 17 5 18 18 6 20 20 0 21 21 4 23 23 4 23 23 0 21 21 2 22 22</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape1</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="polySurfaceShape3" name="polySurfaceShape3">
+      <mesh>
+        <source id="polySurfaceShape3-positions" name="polySurfaceShape3-positions">
+          <float_array id="polySurfaceShape3-positions-array" count="99">-0.5 1.404887 0 -0.5 1.404887 0.5 0 1.876849 0.5 0.5 1.404887 0.5 0.5 1.404887 0 0.5 1.404887 -0.5 0 1.876849 -0.5 -0.5 1.404887 -0.5 -0.5 1.427732 0.5 -0.5 1.427732 0 0 1.899693 0.5 0.5 1.427732 0.5 0.5 1.427732 0 0.5 1.427732 -0.5 0 1.899693 -0.5 -0.5 1.427732 -0.5 -0.4923815 1.408483 0 0 1.873253 0.4923815 -0.4923815 1.408483 0.4923815 0.4923815 1.408483 0 0.4923815 1.408483 0.4923815 0 1.873253 -0.4923815 0.4923815 1.408483 -0.4923815 -0.4923815 1.408483 -0.4923815 -0.4923815 1.386362 0 0 1.851132 0 0 1.851132 0.4923815 -0.4923815 1.386362 0.4923815 0.4923815 1.386362 0 0.4923815 1.386362 0.4923815 0 1.851132 -0.4923815 0.4923815 1.386362 -0.4923815 -0.4923815 1.386362 -0.4923815</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape3-positions-array" count="33" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="polySurfaceShape3-normals" name="polySurfaceShape3-normals">
+          <float_array id="polySurfaceShape3-normals-array" count="336">0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 -0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 0.6864232 -0.7272022 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 0.6492473 -0.6878188 0.3246275 0.6492473 -0.6878188 0.3246275 0.6492473 -0.6878188 0.3246275 0.6492473 -0.6878188 0.3246275 0.4268208 -0.9043362 0 0.4268208 -0.9043362 0 0.4268208 -0.9043362 0 0.4268208 -0.9043362 0 -0.4268202 -0.9043365 0 -0.4268202 -0.9043365 0 -0.4268202 -0.9043365 0 -0.4268202 -0.9043365 0 -0.6492479 -0.6878194 0.3246252 -0.6492479 -0.6878194 0.3246252 -0.6492479 -0.6878194 0.3246252 -0.6492479 -0.6878194 0.3246252 -0.6492473 -0.6878188 -0.3246275 -0.6492473 -0.6878188 -0.3246275 -0.6492473 -0.6878188 -0.3246275 -0.6492473 -0.6878188 -0.3246275 -0.4268208 -0.9043362 0 -0.4268208 -0.9043362 0 -0.4268208 -0.9043362 0 -0.4268208 -0.9043362 0 0.4268202 -0.9043365 0 0.4268202 -0.9043365 0 0.4268202 -0.9043365 0 0.4268202 -0.9043365 0 0.6492479 -0.6878194 -0.3246252 0.6492479 -0.6878194 -0.3246252 0.6492479 -0.6878194 -0.3246252 0.6492479 -0.6878194 -0.3246252 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape3-normals-array" count="112" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="polySurfaceShape3-map1" name="polySurfaceShape3-map1">
+          <float_array id="polySurfaceShape3-map1-array" count="146">0.2009801 0.1947815 0.2009801 0.001553907 0.2098087 0.001553907 0.2098087 0.1947815 0.2009801 0.3880086 0.2098087 0.3880086 0.8067876 0.7784538 0.9891797 0.5852267 0.998008 0.5852267 0.8156163 0.7784538 0.8067876 0.3919996 0.8156163 0.3919996 0.7934617 0.3880081 0.7934617 0.194781 0.8022903 0.194781 0.8022903 0.3880081 0.7934617 0.001553907 0.8022903 0.001553907 0.1932115 0.001553446 0.01082068 0.1947815 0.001992023 0.1947815 0.1843846 0.001553446 0.1932115 0.3880095 0.1843846 0.3880095 0.3997732 0.3880084 0.3997732 0.194781 0.4027175 0.194781 0.4027175 0.3850641 0.3997732 0.001553907 0.4027175 0.004497714 0.5930006 0.3880084 0.5930006 0.3850641 0.5930006 0.001553907 0.5930006 0.004497714 0.7862277 0.3880084 0.7832839 0.3850641 0.7862277 0.001553907 0.7832839 0.004497714 0.7862277 0.194781 0.7832839 0.194781 0.8006524 0.5822831 0.62104 0.7725664 0.612491 0.7725664 0.7921038 0.5822831 0.62104 0.3919998 0.612491 0.3919998 0.6063557 0.3919998 0.6063557 0.5822831 0.5978068 0.5822831 0.5978068 0.3919998 0.6063557 0.7725664 0.5978068 0.7725664 0.5916713 0.5822831 0.5916713 0.7725664 0.5831218 0.7725664 0.5831218 0.5822831 0.5916713 0.3919998 0.5831218 0.3919998 0.3888263 0.5822824 0.5684382 0.3919991 0.5769868 0.3919991 0.3973749 0.5822824 0.5684382 0.7725657 0.5769868 0.7725657 0.002124701 0.5822847 0.1924078 0.5822847 0.1924078 0.7725678 0.002124701 0.7725678 0.1924078 0.3920014 0.002124701 0.3920014 0.3826911 0.5822847 0.3826911 0.7725678 0.3826911 0.3920014</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape3-map1-array" count="73" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="polySurfaceShape3-vertices" name="polySurfaceShape3-vertices">
+          <input semantic="POSITION" source="#polySurfaceShape3-positions"/>
+        </vertices>
+        <triangles material="lambert5SG" count="56">
+          <input semantic="VERTEX" source="#polySurfaceShape3-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#polySurfaceShape3-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#polySurfaceShape3-map1" offset="2" set="0"/>
+          <p>24 0 64 25 1 65 27 3 67 27 3 67 25 1 65 26 2 66 26 4 66 25 5 65 29 7 71 29 7 71 25 5 65 28 6 70 28 8 70 25 9 65 31 11 72 31 11 72 25 9 65 30 10 68 30 12 68 25 13 65 32 15 69 32 15 69 25 13 65 24 14 64 0 16 0 1 17 1 9 19 3 9 19 3 1 17 1 8 18 2 1 20 6 2 21 7 8 23 9 8 23 9 2 21 7 10 22 8 3 25 10 11 26 11 2 24 7 2 24 7 11 26 11 10 27 8 3 28 12 4 29 13 11 31 15 11 31 15 4 29 13 12 30 14 4 32 13 5 33 16 12 35 14 12 35 14 5 33 16 13 34 17 5 36 18 6 37 19 13 39 21 13 39 21 6 37 19 14 38 20 7 41 22 15 42 23 6 40 19 6 40 19 15 42 23 14 43 20 7 44 4 0 45 0 15 47 5 15 47 5 0 45 0 9 46 3 1 49 24 18 50 27 2 48 30 2 48 30 18 50 27 17 51 31 1 52 24 0 53 25 18 55 27 18 55 27 0 53 25 16 54 26 3 57 34 20 58 35 4 56 38 4 56 38 20 58 35 19 59 39 3 60 34 2 61 30 20 63 35 20 63 35 2 61 30 17 62 31 5 65 36 22 66 37 6 64 32 6 64 32 22 66 37 21 67 33 5 68 36 4 69 38 22 71 37 22 71 37 4 69 38 19 70 39 7 73 28 23 74 29 0 72 25 0 72 25 23 74 29 16 75 26 7 76 28 6 77 32 23 79 29 23 79 29 6 77 32 21 78 33 17 80 40 18 81 41 26 83 43 26 83 43 18 81 41 27 82 42 18 84 46 16 85 47 27 87 49 27 87 49 16 85 47 24 86 48 19 88 52 20 89 53 28 91 55 28 91 55 20 89 53 29 90 54 17 93 40 26 94 43 20 92 44 20 92 44 26 94 43 29 95 45 21 96 58 22 97 59 30 99 61 30 99 61 22 97 59 31 98 60 22 100 56 19 101 52 31 103 57 31 103 57 19 101 52 28 102 55 16 104 47 23 105 50 24 107 48 24 107 48 23 105 50 32 106 51 21 109 58 30 110 61 23 108 62 23 108 62 30 110 61 32 111 63</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>polySurfaceShape3</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="polySurfaceShape2" name="polySurfaceShape2">
+      <mesh>
+        <source id="polySurfaceShape2-positions" name="polySurfaceShape2-positions">
+          <float_array id="polySurfaceShape2-positions-array" count="78">-0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 1.501498 0.5 0.5 1.501498 0.5 -0.5 1.501498 -0.5 0.5 1.501498 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5 0 0 0.5 0 -0.5 0.5 0.5 0 0.5 0 1.973459 0.5 -0.5 0 0.5 0 1.973459 0 0.5 1.501498 0 0 1.973459 -0.5 -0.5 1.501498 0 0 0 -0.5 0.5 0 -0.5 0 -0.5 -0.5 -0.5 0 -0.5 0 -0.5 0 0.5 -0.5 0 -0.5 -0.5 0 0.5 0 0 -0.5 0 0</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape2-positions-array" count="26" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="polySurfaceShape2-normals" name="polySurfaceShape2-normals">
+          <float_array id="polySurfaceShape2-normals-array" count="288">0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0 -0.9999999 0 0</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape2-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="polySurfaceShape2-map1" name="polySurfaceShape2-map1">
+          <float_array id="polySurfaceShape2-map1-array" count="102">0.001623197 0.1023336 0.001623197 0.001991974 0.1019649 0.001991974 0.1019649 0.1023336 0.2023064 0.001991974 0.2023064 0.1023336 0.1019649 0.498374 0.001623197 0.403659 0.2023064 0.403659 0.6125085 0.8976657 0.6125085 0.5963401 0.7128502 0.5016258 0.7128502 0.8976657 0.8131917 0.5963401 0.8131917 0.8976657 0.7128502 0.9980077 0.6125085 0.9980077 0.8131917 0.9980077 0.4068262 0.6019676 0.4068262 0.5016261 0.5071678 0.5016261 0.5071678 0.6019676 0.6075093 0.5016261 0.6075093 0.6019676 0.5071678 0.7023093 0.4068262 0.7023093 0.6075093 0.7023093 0.4146713 0.1023336 0.4146713 0.001991974 0.5150129 0.001991974 0.5150129 0.1023336 0.6153544 0.001991974 0.6153544 0.1023336 0.5150129 0.403659 0.4146713 0.403659 0.6153544 0.403659 0.4146713 0.498374 0.5150129 0.498374 0.6153544 0.498374 0.2082263 0.1023336 0.2082263 0.001991974 0.3085679 0.001991974 0.3085679 0.1023336 0.4089095 0.001991974 0.4089095 0.1023336 0.3085679 0.403659 0.2082263 0.403659 0.4089095 0.403659 0.2082263 0.498374 0.3085679 0.498374 0.4089095 0.498374</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape2-map1-array" count="51" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="polySurfaceShape2-vertices" name="polySurfaceShape2-vertices">
+          <input semantic="POSITION" source="#polySurfaceShape2-positions"/>
+        </vertices>
+        <triangles material="lambert2SG" count="48">
+          <input semantic="VERTEX" source="#polySurfaceShape2-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#polySurfaceShape2-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#polySurfaceShape2-map1" offset="2" set="0"/>
+          <p>12 0 0 0 1 1 8 3 3 8 3 3 0 1 1 9 2 2 16 4 45 2 5 47 13 7 49 13 7 49 2 5 47 11 6 50 20 8 9 4 9 10 17 11 12 17 11 12 4 9 10 15 10 11 23 12 18 6 13 19 21 15 21 21 15 21 6 13 19 19 14 20 10 16 27 1 17 28 24 19 30 24 19 30 1 17 28 22 18 29 20 20 39 6 21 40 25 23 42 25 23 42 6 21 40 23 22 41 9 24 2 1 25 4 8 27 3 8 27 3 1 25 4 10 26 5 10 28 5 3 29 8 8 31 3 8 31 3 3 29 8 11 30 6 11 32 6 2 33 7 8 35 3 8 35 3 2 33 7 12 34 0 11 36 36 3 37 34 13 39 37 13 39 37 3 37 34 14 38 33 14 40 33 5 41 35 13 43 37 13 43 37 5 41 35 15 42 38 15 44 48 4 45 46 13 47 49 13 47 49 4 45 46 16 46 45 15 48 11 5 49 13 17 51 12 17 51 12 5 49 13 18 50 14 18 52 14 7 53 17 17 55 12 17 55 12 7 53 17 19 54 15 19 56 15 6 57 16 17 59 12 17 59 12 6 57 16 20 58 9 19 60 20 7 61 22 21 63 21 21 63 21 7 61 22 22 62 23 22 64 23 1 65 26 21 67 21 21 67 21 1 65 26 9 66 24 9 68 24 0 69 25 21 71 21 21 71 21 0 69 25 23 70 18 22 72 29 7 73 31 24 75 30 24 75 30 7 73 31 18 74 32 18 76 32 5 77 35 24 79 30 24 79 30 5 77 35 14 78 33 14 80 33 3 81 34 24 83 30 24 83 30 3 81 34 10 82 27 23 84 41 0 85 43 25 87 42 25 87 42 0 85 43 12 86 44 12 88 44 2 89 47 25 91 42 25 91 42 2 89 47 16 90 45 16 92 45 4 93 46 25 95 42 25 95 42 4 93 46 20 94 39</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>polySurfaceShape2</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="polySurfaceShape3_1" name="polySurfaceShape3">
+      <mesh>
+        <source id="polySurfaceShape3_1-positions" name="polySurfaceShape3_1-positions">
+          <float_array id="polySurfaceShape3_1-positions-array" count="27">-0.5 1.427732 0.5 -0.5 1.427732 0 0 1.899693 0.5 0 1.899693 0 0.5 1.427732 0.5 0.5 1.427732 0 0.5 1.427732 -0.5 0 1.899693 -0.5 -0.5 1.427732 -0.5</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape3_1-positions-array" count="9" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="polySurfaceShape3_1-normals" name="polySurfaceShape3_1-normals">
+          <float_array id="polySurfaceShape3_1-normals-array" count="48">-0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0 -0.6864232 0.7272022 0</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape3_1-normals-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="polySurfaceShape3_1-map1" name="polySurfaceShape3_1-map1">
+          <float_array id="polySurfaceShape3_1-map1-array" count="18">0 0.5 0 0 0.5 0 0.5 0.4999999 1 0 1 0.5 1 1 0.5 1 0 1</float_array>
+          <technique_common>
+            <accessor source="#polySurfaceShape3_1-map1-array" count="9" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="polySurfaceShape3_1-vertices" name="polySurfaceShape3_1-vertices">
+          <input semantic="POSITION" source="#polySurfaceShape3_1-positions"/>
+        </vertices>
+        <triangles material="lambert3SG" count="8">
+          <input semantic="VERTEX" source="#polySurfaceShape3_1-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#polySurfaceShape3_1-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#polySurfaceShape3_1-map1" offset="2" set="0"/>
+          <p>1 0 0 0 1 1 3 3 3 3 3 3 0 1 1 2 2 2 2 4 2 4 5 4 3 7 3 3 7 3 4 5 4 5 6 5 5 8 5 6 9 6 3 11 3 3 11 3 6 9 6 7 10 7 7 12 7 8 13 8 3 15 3 3 15 3 8 13 8 1 14 0</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>polySurfaceShape3</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VisualSceneNode" name="houseTall">
+      <node id="pCube1" name="pCube1" type="NODE">
+        <matrix sid="transform">20 0 0 0 0 0.5 0 0 0 0 20 0 0 0 0 1</matrix>
+        <instance_geometry url="#pCubeShape1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lambert4SG" target="#lambert4">
+                <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>pCube1</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="pCube2" name="pCube2" type="NODE">
+        <matrix sid="transform">10 0 0 0 0 4.752488 0 2.627726 0 0 16 0 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>pCube2</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="polySurface2" name="polySurface2" type="NODE">
+        <matrix sid="transform">11.06767 0 0 0 0 5.259895 0 2.187139 0 0 17.70827 0 0 0 0 1</matrix>
+        <instance_geometry url="#polySurfaceShape3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lambert5SG" target="#lambert5">
+                <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>polySurface2</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="polySurface1" name="polySurface1" type="NODE">
+        <matrix sid="transform">10 0 0 0 0 4.752488 0 2.627726 0 0 16 0 0 0 0 1</matrix>
+        <instance_geometry url="#polySurfaceShape2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lambert2SG" target="#lambert2">
+                <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                <bind_vertex_input semantic="TEX1" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>polySurface1</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="group1" name="group1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>group1</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="group2" name="group2" type="NODE">
+        <matrix sid="transform">0 0 -1 -8.010973 0 1 0 0 1 0 0 2.971317 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>group2</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="polySurface3" name="polySurface3" type="NODE">
+        <matrix sid="transform">11.06767 0 0 0 0 5.259895 0 2.187 0 0 17.70827 0 0 0 0 1</matrix>
+        <instance_geometry url="#polySurfaceShape3_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lambert3SG" target="#lambert3">
+                <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                <bind_vertex_input semantic="TEX1" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>polySurface3</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VisualSceneNode"/>
+  </scene>
+</COLLADA>

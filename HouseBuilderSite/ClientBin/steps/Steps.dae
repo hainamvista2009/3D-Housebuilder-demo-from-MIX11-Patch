@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Eric Anderson</author>
+      <authoring_tool>OpenCOLLADA2011 x64</authoring_tool>
+      <comments>
+			ColladaMaya export options: 
+			bakeTransforms=1;relativePaths=1;copyTextures=1;exportTriangles=1;exportCgfxFileReferences=1;
+			isSampling=0;curveConstrainSampling=0;removeStaticCurves=1;exportPolygonMeshes=1;exportLights=1;
+			exportCameras=1;exportJointsAndSkin=1;exportAnimations=1;exportInvisibleNodes=0;exportDefaultCameras=0;
+			exportTexCoords=1;exportNormals=1;exportNormalsPerVertex=1;exportVertexColors=1;exportVertexColorsPerVertex=1;
+			exportTexTangents=0;exportTangents=0;exportReferencedMaterials=0;exportMaterialsOnly=0;
+			exportXRefs=1;dereferenceXRefs=1;exportCameraAsLookat=0;cameraXFov=0;cameraYFov=1;doublePrecision=0
+		</comments>
+      <source_data>file:///C:/Users/Eric%20Anderson/Documents/maya/projects/default/untitled</source_data>
+    </contributor>
+    <created>2011-03-30T13:30:38</created>
+    <modified>2011-03-30T13:30:38</modified>
+    <unit name="centimeter" meter="0.01"/>
+    <up_axis>Y_UP</up_axis>
+  </asset>
+  <library_materials>
+    <material id="lambert1" name="lambert1">
+      <instance_effect url="#lambert1-fx"/>
+    </material>
+    <material id="lambert1_1" name="lambert1_1">
+      <instance_effect url="#lambert1-fx_1"/>
+    </material>
+    <material id="lambert2" name="lambert2">
+      <instance_effect url="#lambert2-fx"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="lambert1-fx">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.4 0.4 0.4 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert1-fx_1">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.4 0.4 0.4 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert2-fx">
+      <profile_COMMON>
+        <newparam sid="Steps_initialShadingGroup_pCube12_fnbake1-surface">
+          <surface type="2D">
+            <init_from>Steps_initialShadingGroup_pCube12_fnbake1</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="Steps_initialShadingGroup_pCube12_fnbake1-sampler">
+          <sampler2D>
+            <source>Steps_initialShadingGroup_pCube12_fnbake1-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <texture texture="Steps_initialShadingGroup_pCube12_fnbake1-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.5 0.5 0.5 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images>
+    <image id="Steps_initialShadingGroup_pCube12_fnbake1" name="Steps_initialShadingGroup_pCube12_fnbake1">
+      <init_from>./Steps-initialShadingGroup-pCube12.jpg</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>Steps_initialShadingGroup_pCube12_fnbake1</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+  </library_images>
+  <library_geometries>
+    <geometry id="pCubeShape12" name="pCubeShape12">
+      <mesh>
+        <source id="pCubeShape12-positions" name="pCubeShape12-positions">
+          <float_array id="pCubeShape12-positions-array" count="222">-0.007526175 -0.2138046 0.7746527 0.1841403 -0.2138046 0.7746527 0.3758073 -0.2138046 0.7746527 0.5674738 -0.2138046 0.7746527 -0.007526175 -0.0712678 0.7746527 0.1841403 -0.0712678 0.7746527 0.3758073 -0.0712678 0.7746527 0.5674738 -0.0712678 0.7746527 -0.007526175 0.0712678 0.7746527 0.1841403 0.0712678 0.7746527 0.3758073 0.0712678 0.7746527 0.5674738 0.0712678 0.7746527 -0.007526175 0.2138046 0.7746527 0.1841403 0.2138046 0.7746527 0.3758073 0.2138046 0.7746527 0.5674738 0.2138046 0.7746527 -0.007526175 0.2138046 0.2582175 0.1841403 0.2138046 0.2582175 0.3758073 0.2138046 0.2582175 0.5674738 0.2138046 0.2582175 -0.007526175 0.2138046 -0.2582175 0.1841403 0.2138046 -0.2582175 0.3758073 0.2138046 -0.2582175 0.5674738 0.2138046 -0.2582175 -0.007526175 0.2138046 -0.7746527 0.1841403 0.2138046 -0.7746527 0.3758073 0.2138046 -0.7746527 0.5674738 0.2138046 -0.7746527 -0.007526175 0.0712678 -0.7746527 0.1841403 0.0712678 -0.7746527 0.3758073 0.0712678 -0.7746527 0.5674738 0.0712678 -0.7746527 -0.007526175 -0.0712678 -0.7746527 0.1841403 -0.0712678 -0.7746527 0.3758073 -0.0712678 -0.7746527 0.5674738 -0.0712678 -0.7746527 -0.007526175 -0.2138046 -0.7746527 0.1841403 -0.2138046 -0.7746527 0.3758073 -0.2138046 -0.7746527 0.5674738 -0.2138046 -0.7746527 -0.007526175 -0.2138046 -0.2582175 0.1841403 -0.2138046 -0.2582175 0.3758073 -0.2138046 -0.2582175 0.5674738 -0.2138046 -0.2582175 -0.007526175 -0.2138046 0.2582175 0.1841403 -0.2138046 0.2582175 0.3758073 -0.2138046 0.2582175 0.5674738 -0.2138046 0.2582175 0.5674738 0.0712678 -0.2582175 0.5674738 0.0712678 0.2582175 -0.007526175 -0.0712678 -0.2582175 -0.007526175 -0.0712678 0.2582175 -0.007526175 0.0712678 -0.2582175 -0.007526175 0.0712678 0.2582175 0.7651858 -0.2138046 -0.7746527 0.7651858 -0.2138046 -0.2582175 0.7651858 -0.0712678 -0.7746527 0.7651858 -0.0712678 -0.2582175 0.7651858 -0.2138046 0.2582175 0.7651858 -0.0712678 0.2582175 0.7651858 -0.2138046 0.7746527 0.7651858 -0.0712678 0.7746527 0.7651858 0.0712678 -0.7746527 0.7651858 0.0712678 -0.2582175 0.7651858 0.0712678 0.2582175 0.7651858 0.0712678 0.7746527 0.9738827 -0.2138046 -0.7746527 0.9738827 -0.2138046 -0.2582175 0.9738827 -0.0712678 -0.7746527 0.9738827 -0.0712678 -0.2582175 0.9738827 -0.2138046 0.2582175 0.9738827 -0.0712678 0.2582175 0.9738827 -0.2138046 0.7746527 0.9738827 -0.0712678 0.7746527</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape12-positions-array" count="74" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape12-normals" name="pCubeShape12-normals">
+          <float_array id="pCubeShape12-normals-array" count="1296">0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape12-normals-array" count="432" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape12-pCubeShape12-pCubeShape12-map1" name="pCubeShape12-pCubeShape12-pCubeShape12-map1">
+          <float_array id="pCubeShape12-pCubeShape12-pCubeShape12-map1-array" count="276">0.001935 0.457038 0.001935 0.368168 0.090804 0.368168 0.090804 0.457038 0.001935 0.279299 0.090804 0.279299 0.179674 0.368168 0.179674 0.457038 0.001935 0.19043 0.090804 0.19043 0.179674 0.279299 0.268543 0.368168 0.268543 0.457038 0.001935 0.098758 0.090804 0.098758 0.179674 0.19043 0.268543 0.279299 0.001935 0.001992 0.090804 0.001992 0.179674 0.098758 0.268543 0.19043 0.702863 0.460915 0.791732 0.460915 0.791732 0.549784 0.702863 0.549784 0.880601 0.460915 0.880601 0.549784 0.791732 0.638653 0.702863 0.638653 0.969471 0.460915 0.969471 0.549784 0.880601 0.638653 0.791732 0.727523 0.702863 0.727523 0.969471 0.638653 0.880601 0.727523 0.969471 0.727523 0.547373 0.457038 0.547373 0.368168 0.636242 0.368168 0.636242 0.457038 0.547373 0.279299 0.636242 0.279299 0.725111 0.368168 0.725111 0.457038 0.547373 0.19043 0.636242 0.19043 0.725111 0.279299 0.813981 0.368168 0.813981 0.457038 0.725111 0.19043 0.813981 0.279299 0.636242 0.098757 0.725111 0.098757 0.813981 0.19043 0.813981 0.098757 0.725111 0.001992 0.813981 0.001992 0.274749 0.457038 0.274749 0.368168 0.363618 0.368168 0.363618 0.457038 0.274749 0.279299 0.363618 0.279299 0.452487 0.368168 0.452487 0.457038 0.274749 0.19043 0.363618 0.19043 0.452487 0.279299 0.541356 0.368168 0.541356 0.457038 0.274749 0.098758 0.363618 0.098758 0.452487 0.19043 0.541356 0.279299 0.274749 0.001992 0.363618 0.001992 0.452487 0.098758 0.541356 0.19043 0.452487 0.001992 0.541356 0.098758 0.541356 0.001992 0.608034 0.549784 0.608034 0.460915 0.696903 0.460915 0.696903 0.549784 0.608034 0.638653 0.696903 0.638653 0.608034 0.727522 0.696903 0.727522 0.513205 0.549784 0.513205 0.460915 0.602074 0.460915 0.602074 0.549784 0.513205 0.638654 0.602074 0.638654 0.513205 0.727523 0.602074 0.727523 0.418375 0.549784 0.418375 0.460915 0.507245 0.460915 0.507245 0.549784 0.418375 0.638654 0.507245 0.638654 0.418375 0.727523 0.507245 0.727523 0.145808 0.460915 0.234677 0.460915 0.234677 0.549784 0.145808 0.549784 0.323546 0.460915 0.323546 0.549784 0.234677 0.638654 0.145808 0.638654 0.412415 0.460915 0.412415 0.549784 0.323546 0.638654 0.234677 0.727523 0.145808 0.727523 0.412415 0.638654 0.323546 0.727523 0.412415 0.727523 0.048175 0.727523 0.048175 0.638654 0.139848 0.638654 0.139848 0.727523 0.048175 0.549784 0.139848 0.549784 0.048175 0.460915 0.139848 0.460915 0.001935 0.998008 0.001935 0.909139 0.0987 0.909139 0.0987 0.998008 0.001935 0.82027 0.0987 0.82027 0.001935 0.7314 0.0987 0.7314</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape12-pCubeShape12-pCubeShape12-map1-array" count="138" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape12-vertices" name="pCubeShape12-vertices">
+          <input semantic="POSITION" source="#pCubeShape12-positions"/>
+        </vertices>
+        <triangles material="lambert2SG" count="144">
+          <input semantic="VERTEX" source="#pCubeShape12-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape12-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape12-pCubeShape12-pCubeShape12-map1" offset="2" set="0"/>
+          <p>0 0 0 1 1 1 4 2 3 4 3 3 1 4 1 5 5 2 1 6 1 2 7 4 5 8 2 5 9 2 2 10 4 6 11 5 2 12 4 3 13 8 6 14 5 6 15 5 3 16 8 7 17 9 4 18 3 5 19 2 8 20 7 8 21 7 5 22 2 9 23 6 5 24 2 6 25 5 9 26 6 9 27 6 6 28 5 10 29 10 6 30 5 7 31 9 10 32 10 10 33 10 7 34 9 11 35 15 8 36 7 9 37 6 12 38 12 12 39 12 9 40 6 13 41 11 9 42 6 10 43 10 13 44 11 13 45 11 10 46 10 14 47 16 10 48 10 11 49 15 14 50 16 14 51 16 11 52 15 15 53 20 12 54 21 13 55 22 16 56 24 16 57 24 13 58 22 17 59 23 13 60 22 14 61 25 17 62 23 17 63 23 14 64 25 18 65 26 14 66 25 15 67 29 18 68 26 18 69 26 15 70 29 19 71 30 16 72 24 17 73 23 20 74 28 20 75 28 17 76 23 21 77 27 17 78 23 18 79 26 21 80 27 21 81 27 18 82 26 22 83 31 18 84 26 19 85 30 22 86 31 22 87 31 19 88 30 23 89 34 20 90 28 21 91 27 24 92 33 24 93 33 21 94 27 25 95 32 21 96 27 22 97 31 25 98 32 25 99 32 22 100 31 26 101 35 22 102 31 23 103 34 26 104 35 26 105 35 23 106 34 27 107 36 24 108 37 25 109 38 28 110 40 28 111 40 25 112 38 29 113 39 25 114 38 26 115 41 29 116 39 29 117 39 26 118 41 30 119 42 26 120 41 27 121 45 30 122 42 30 123 42 27 124 45 31 125 46 28 126 40 29 127 39 32 128 44 32 129 44 29 130 39 33 131 43 29 132 39 30 133 42 33 134 43 33 135 43 30 136 42 34 137 47 30 138 42 31 139 46 34 140 47 34 141 47 31 142 46 35 143 50 32 144 44 33 145 43 36 146 49 36 147 49 33 148 43 37 149 48 33 150 43 34 151 47 37 152 48 37 153 48 34 154 47 38 155 51 34 156 47 35 157 50 38 158 51 38 159 51 35 160 50 39 161 54 36 162 58 37 163 59 40 164 61 40 165 61 37 166 59 41 167 60 37 168 59 38 169 62 41 170 60 41 171 60 38 172 62 42 173 63 38 174 62 39 175 66 42 176 63 42 177 63 39 178 66 43 179 67 40 180 61 41 181 60 44 182 65 44 183 65 41 184 60 45 185 64 41 186 60 42 187 63 45 188 64 45 189 64 42 190 63 46 191 68 42 192 63 43 193 67 46 194 68 46 195 68 43 196 67 47 197 73 44 198 65 45 199 64 0 200 70 0 201 70 45 202 64 1 203 69 45 204 64 46 205 68 1 206 69 1 207 69 46 208 68 2 209 74 46 210 68 47 211 73 2 212 74 2 213 74 47 214 73 3 215 78 67 216 82 66 217 83 69 218 85 69 219 85 66 220 83 68 221 84 70 222 86 67 223 82 71 224 87 71 225 87 67 226 82 69 227 85 72 228 88 70 229 86 73 230 89 73 231 89 70 232 86 71 233 87 57 234 90 56 235 91 63 236 93 63 237 93 56 238 91 62 239 92 59 240 94 57 241 90 64 242 95 64 243 95 57 244 90 63 245 93 61 246 96 59 247 94 65 248 97 65 249 97 59 250 94 64 251 95 48 252 98 31 253 99 23 254 101 23 255 101 31 256 99 27 257 100 49 258 102 48 259 98 19 260 103 19 261 103 48 262 98 23 263 101 11 264 104 49 265 102 15 266 105 15 267 105 49 268 102 19 269 103 36 270 106 40 271 107 32 272 109 32 273 109 40 274 107 50 275 108 40 276 107 44 277 110 50 278 108 50 279 108 44 280 110 51 281 111 44 282 110 0 283 114 51 284 111 51 285 111 0 286 114 4 287 115 32 288 109 50 289 108 28 290 113 28 291 113 50 292 108 52 293 112 50 294 108 51 295 111 52 296 112 52 297 112 51 298 111 53 299 116 51 300 111 4 301 115 53 302 116 53 303 116 4 304 115 8 305 119 28 306 113 52 307 112 24 308 118 24 309 118 52 310 112 20 311 117 52 312 112 53 313 116 20 314 117 20 315 117 53 316 116 16 317 120 53 318 116 8 319 119 16 320 120 16 321 120 8 322 119 12 323 121 43 324 67 39 325 66 55 326 72 55 327 72 39 328 66 54 329 71 39 330 54 35 331 50 54 332 55 54 333 55 35 334 50 56 335 53 47 336 73 43 337 67 58 338 77 58 339 77 43 340 67 55 341 72 3 342 78 47 343 73 60 344 80 60 345 80 47 346 73 58 347 77 7 348 9 3 349 8 61 350 14 61 351 14 3 352 8 60 353 13 35 354 50 31 355 46 56 356 53 56 357 53 31 358 46 62 359 52 31 360 122 48 361 123 62 362 125 62 363 125 48 364 123 63 365 124 48 366 123 49 367 126 63 368 124 63 369 124 49 370 126 64 371 127 49 372 126 11 373 128 64 374 127 64 375 127 11 376 128 65 377 129 11 378 15 7 379 9 65 380 19 65 381 19 7 382 9 61 383 14 55 384 72 54 385 71 67 386 76 67 387 76 54 388 71 66 389 75 54 390 55 56 391 53 66 392 57 66 393 57 56 394 53 68 395 56 56 396 130 57 397 131 68 398 133 68 399 133 57 400 131 69 401 132 58 402 77 55 403 72 70 404 79 70 405 79 55 406 72 67 407 76 57 408 131 59 409 134 69 410 132 69 411 132 59 412 134 71 413 135 60 414 80 58 415 77 72 416 81 72 417 81 58 418 77 70 419 79 59 420 134 61 421 136 71 422 135 71 423 135 61 424 136 73 425 137 61 426 14 60 427 13 73 428 18 73 429 18 60 430 13 72 431 17</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape12</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VisualSceneNode" name="untitled">
+      <node id="pCube12" name="pCube12" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#pCubeShape12">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lambert2SG" target="#lambert2">
+                <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>pCube12</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="tooltip0" name="tooltip0" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0.4714728 0 0 1 1.465665 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>tooltip0</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="tooltip1" name="tooltip1" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0.4714728 0 0 1 -1.475915 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>tooltip1</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VisualSceneNode"/>
+  </scene>
+</COLLADA>

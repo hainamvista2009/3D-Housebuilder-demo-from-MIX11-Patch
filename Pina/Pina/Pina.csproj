@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6AB0DF65-BDE8-4BF4-B5AB-500EC0BC1CF5}</ProjectGuid>
+    <ProjectTypeGuids>{A1591282-1198-4647-A2B1-27E5FF5F6F3B};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Pina</RootNamespace>
+    <AssemblyName>Pina</AssemblyName>
+    <TargetFrameworkIdentifier>Silverlight</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <SilverlightVersion>$(TargetFrameworkVersion)</SilverlightVersion>
+    <SilverlightApplication>false</SilverlightApplication>
+    <ValidateXaml>true</ValidateXaml>
+    <ThrowErrorsInValidation>true</ThrowErrorsInValidation>
+  </PropertyGroup>
+  <!-- This property group is only here to support building this project using the 
+       MSBuild 3.5 toolset. In order to work correctly with this older toolset, it needs 
+       to set the TargetFrameworkVersion to v3.5 -->
+  <PropertyGroup Condition="'$(MSBuildToolsVersion)' == '3.5'">
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Bin\Debug</OutputPath>
+    <DefineConstants>DEBUG;TRACE;SILVERLIGHT</DefineConstants>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Bin\Release</OutputPath>
+    <DefineConstants>TRACE;SILVERLIGHT</DefineConstants>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="mscorlib" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows" />
+    <Reference Include="system" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows.Browser" />
+    <Reference Include="System.Xml.Linq, Version=2.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xml.Serialization, Version=2.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xml.Utils, Version=2.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xml.XPath, Version=2.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Asset.cs" />
+    <Compile Include="AssetChildren\Contributor.cs" />
+    <Compile Include="Core\Input.cs" />
+    <Compile Include="Core\SemanticType.cs" />
+    <Compile Include="Core\Source.cs" />
+    <Compile Include="Core\TextureOrColor.cs" />
+    <Compile Include="Core\ValueCollections\Accessor.cs" />
+    <Compile Include="Core\ValueCollections\FloatUVValueCollection.cs" />
+    <Compile Include="Core\Values\ColorValue.cs" />
+    <Compile Include="Core\Values\FloatUVValue.cs" />
+    <Compile Include="Core\Values\FloatSTValue.cs" />
+    <Compile Include="Core\ValueCollections\FloatSTValueCollection.cs" />
+    <Compile Include="Core\ValueCollections\FloatValueCollection.cs" />
+    <Compile Include="Core\Values\FloatXYZValue.cs" />
+    <Compile Include="Core\ValueCollections\FloatXYZValueCollection.cs" />
+    <Compile Include="Core\Values\TextureValue.cs" />
+    <Compile Include="Core\Values\ValueBase.cs" />
+    <Compile Include="Document.cs" />
+    <Compile Include="Exceptions.cs" />
+    <Compile Include="Instances\CameraInstance.cs" />
+    <Compile Include="Instances\EffectInstance.cs" />
+    <Compile Include="Instances\GeometryInstance.cs" />
+    <Compile Include="Instances\MaterialInstance.cs" />
+    <Compile Include="Instances\NodeInstance.cs" />
+    <Compile Include="Instances\LightInstance.cs" />
+    <Compile Include="Instances\VisualSceneInstance.cs" />
+    <Compile Include="Libraries\Camera.cs" />
+    <Compile Include="Libraries\EffectTypes\BlinnEffect.cs" />
+    <Compile Include="Libraries\EffectTypes\LambertEffect.cs" />
+    <Compile Include="Libraries\EffectTypes\ConstantEffect.cs" />
+    <Compile Include="Libraries\EffectTypes\Effect.cs" />
+    <Compile Include="Libraries\EffectTypes\PhongEffect.cs" />
+    <Compile Include="Libraries\EffectTypes\TextureParams\Surface.cs" />
+    <Compile Include="Libraries\EffectTypes\TextureParams\NewParam.cs" />
+    <Compile Include="Libraries\EffectTypes\TextureParams\Sampler2D.cs" />
+    <Compile Include="Libraries\GeometryTypes\GeometryBase.cs" />
+    <Compile Include="Libraries\GeometryTypes\Mesh.cs" />
+    <Compile Include="Instances\Instance.cs" />
+    <Compile Include="Libraries\GeometryTypes\ShapeTypes\Polylist.cs" />
+    <Compile Include="Libraries\GeometryTypes\ShapeTypes\ShapeBase.cs" />
+    <Compile Include="Libraries\GeometryTypes\ShapeTypes\Triangles.cs" />
+    <Compile Include="Libraries\Image.cs" />
+    <Compile Include="Libraries\Material.cs" />
+    <Compile Include="Libraries\VisualScene.cs" />
+    <Compile Include="Libraries\VisualSceneTypes\LookAt.cs" />
+    <Compile Include="Libraries\VisualSceneTypes\Matrix.cs" />
+    <Compile Include="Libraries\VisualSceneTypes\Scale.cs" />
+    <Compile Include="Libraries\VisualSceneTypes\Rotate.cs" />
+    <Compile Include="Libraries\VisualSceneTypes\Transformation.cs" />
+    <Compile Include="Libraries\VisualSceneTypes\Translate.cs" />
+    <Compile Include="Library.cs" />
+    <Compile Include="Xml.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Scene.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\Silverlight\$(SilverlightVersion)\Microsoft.Silverlight.CSharp.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{A1591282-1198-4647-A2B1-27E5FF5F6F3B}">
+        <SilverlightProjectProperties />
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

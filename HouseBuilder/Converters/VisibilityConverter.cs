@@ -1,0 +1,83 @@
+﻿using System;
+using System.Net;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Documents;
+using System.Windows.Ink;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Animation;
+using System.Windows.Shapes;
+using System.Windows.Data;
+using System.Collections;
+
+namespace HouseBuilder.Converters
+{
+    public class VisibilityConverter : IValueConverter
+    {
+        public object Convert(object value, Type targetType, object parameter, System.Globalization.CultureInfo culture)
+        {
+            if (value is bool)
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return ((bool)value) ? Visibility.Collapsed : Visibility.Visible;
+                }
+                return ((bool)value) ? Visibility.Visible : Visibility.Collapsed;
+            }
+            else if (value is int)
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return ((int)value) != 0 ? Visibility.Collapsed : Visibility.Visible;
+                }
+                return ((int)value) != 0 ? Visibility.Visible : Visibility.Collapsed;
+            }
+            else if (value is long)
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return ((long)value) != 0 ? Visibility.Collapsed : Visibility.Visible;
+                }
+                return ((long)value) != 0 ? Visibility.Visible : Visibility.Collapsed;
+            }
+            else if (value is double)
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return ((double)value) != 0 ? Visibility.Collapsed : Visibility.Visible;
+                }
+                return ((double)value) != 0 ? Visibility.Visible : Visibility.Collapsed;
+            }
+            else if (value is IList)
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return ((IList)value).Count != 0 ? Visibility.Collapsed : Visibility.Visible;
+                }
+                return ((IList)value).Count != 0 ? Visibility.Visible : Visibility.Collapsed;
+            }
+            else if (value is DateTime)
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return ((DateTime)value) != DateTime.MinValue ? Visibility.Collapsed : Visibility.Visible;
+                }
+                return ((DateTime)value) != DateTime.MinValue ? Visibility.Visible : Visibility.Collapsed;
+            }
+            else
+            {
+                if (parameter is string && (string)parameter == "!")
+                {
+                    return value == null ? Visibility.Visible : Visibility.Collapsed;
+                }
+                return value == null ? Visibility.Collapsed : Visibility.Visible;
+            }
+        }
+
+        public object ConvertBack(object value, Type targetType, object parameter, System.Globalization.CultureInfo culture)
+        {
+            throw new NotImplementedException();
+        }
+    }
+}

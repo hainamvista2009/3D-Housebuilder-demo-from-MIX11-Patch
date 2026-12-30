@@ -1,0 +1,4 @@
+COLLADA XML parser for Silverlight written in C#.  
+
+This is very much a work in progress with the eventual goal to support a minimal set of the COLLADA format.  
+

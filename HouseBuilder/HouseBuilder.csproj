@@ -1,0 +1,289 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <!--<ExpressionBlendVersion>4.0.20525.0</ExpressionBlendVersion>-->
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3C887375-D759-4647-B04E-142E1021715F}</ProjectGuid>
+    <ProjectTypeGuids>{A1591282-1198-4647-A2B1-27E5FF5F6F3B};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>HouseBuilder</RootNamespace>
+    <AssemblyName>HouseBuilder</AssemblyName>
+    <TargetFrameworkIdentifier>Silverlight</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v5.0</TargetFrameworkVersion>
+    <SilverlightVersion>$(TargetFrameworkVersion)</SilverlightVersion>
+    <SilverlightApplication>true</SilverlightApplication>
+    <SupportedCultures>
+    </SupportedCultures>
+    <XapOutputs>true</XapOutputs>
+    <GenerateSilverlightManifest>true</GenerateSilverlightManifest>
+    <XapFilename>HouseBuilder.xap</XapFilename>
+    <SilverlightManifestTemplate>Properties\AppManifest.xml</SilverlightManifestTemplate>
+    <SilverlightAppEntry>HouseBuilder.App</SilverlightAppEntry>
+    <TestPageFileName>TestPage.html</TestPageFileName>
+    <CreateTestPage>true</CreateTestPage>
+    <ValidateXaml>true</ValidateXaml>
+    <EnableOutOfBrowser>false</EnableOutOfBrowser>
+    <UsePlatformExtensions>false</UsePlatformExtensions>
+    <ThrowErrorsInValidation>true</ThrowErrorsInValidation>
+    <LinkedServerProject>
+    </LinkedServerProject>
+    <Utf8Output>true</Utf8Output>
+    <ExpressionBlendVersion>4.1.10316.20</ExpressionBlendVersion>
+  </PropertyGroup>
+  <!-- This property group is only here to support building this project using the
+		MSBuild 3.5 toolset. In order to work correctly with this older toolset, it needs 
+		to set the TargetFrameworkVersion to v3.5 -->
+  <PropertyGroup Condition="'$(MSBuildToolsVersion)' == '3.5'">
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Bin\Debug</OutputPath>
+    <DefineConstants>DEBUG;TRACE;SILVERLIGHT</DefineConstants>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Bin\Release</OutputPath>
+    <DefineConstants>TRACE;SILVERLIGHT</DefineConstants>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Xna.Framework.Math">
+      <HintPath>..\Lib\Microsoft.Xna.Framework.Math.dll</HintPath>
+    </Reference>
+    <Reference Include="mscorlib" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="system" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Windows.Controls.Data" />
+    <Reference Include="System.Windows.Controls.Data.Input" />
+    <Reference Include="System.Windows.Controls.Navigation" />
+    <Reference Include="System.Windows.Data" />
+    <Reference Include="System.Windows.Interactivity, Version=5.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Windows.Browser" />
+    <Reference Include="System.Xml.Linq, Version=5.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Camera.cs" />
+    <Compile Include="Commands\DelegateCommand.cs" />
+    <Compile Include="ContentManager.cs" />
+    <Compile Include="Controls\ComboBox.cs" />
+    <Compile Include="Controls\HouseBuilderApp.cs" />
+    <Compile Include="Controls\IterativeSelector.cs" />
+    <Compile Include="Controls\TooltipShape.cs" />
+    <Compile Include="Controls\Viewport3D.cs" />
+    <Compile Include="Converters\BooleanConverter.cs" />
+    <Compile Include="Converters\VisibilityConverter.cs" />
+    <Compile Include="Keyboard.cs" />
+    <Compile Include="MainPage.xaml.cs">
+      <DependentUpon>MainPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SampleData\SampleDataSource\SampleDataSource.xaml.cs">
+      <DependentUpon>SampleDataSource.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ViewModels\DetailViewModel.cs" />
+    <Compile Include="ViewModels\DetailViewModels\DoorViewModel.cs" />
+    <Compile Include="ViewModels\DetailViewModels\LightViewModel.cs" />
+    <Compile Include="ViewModels\DetailViewModels\MaterialTypeViewModel.cs" />
+    <Compile Include="ViewModels\DetailViewModels\DetailWithMaterialViewModel.cs" />
+    <Compile Include="ViewModels\DetailViewModels\WattageViewModel.cs" />
+    <Compile Include="ViewModels\DetailViewModels\WindowViewModel.cs" />
+    <Compile Include="ViewModels\HouseBuilderState.cs" />
+    <Compile Include="ViewModels\HouseConstructionItem.cs" />
+    <Compile Include="ViewModels\HouseViewModel.cs" />
+    <Compile Include="ViewModels\IConstructionListItem.cs" />
+    <Compile Include="ViewModels\Main.cs" />
+    <Compile Include="ViewModels\HouseConstructionList.cs" />
+    <Compile Include="ViewModels\HouseDetails.cs" />
+    <Compile Include="ViewModels\HouseSelector.cs" />
+    <Compile Include="ViewModels\MeshViewModel.cs" />
+    <Compile Include="ViewModels\ViewModel.cs" />
+    <Compile Include="WrapPanel\NumericExtensions.cs" />
+    <Compile Include="WrapPanel\OrientedSize.cs" />
+    <Compile Include="WrapPanel\WrapPanel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </ApplicationDefinition>
+    <Page Include="MainPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="SampleData\SampleDataSource\SampleDataSource.xaml">
+      <Generator>MSBuild:MarkupCompilePass1</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\AppManifest.xml" />
+    <DesignTimeOnly Include="SampleData\SampleDataSource\SampleDataSource.xsd" />
+    <None Include="Shaders\CompileShaders.cmd" />
+    <Resource Include="house builder_Images\door_icon.png" />
+    <Resource Include="house builder_Images\grabber.png" />
+    <Resource Include="house builder_Images\lightbulb_icon.png" />
+    <Resource Include="house builder_Images\door_icon_cl.png" />
+    <Resource Include="house builder_Images\generic_icon_cl.png" />
+    <Resource Include="house builder_Images\lightbulb_icon_cl.png" />
+    <Resource Include="house builder_Images\window_icon_cl.png" />
+    <Content Include="Shaders\ModelPS.fx" />
+    <Resource Include="door_icon_toolbar.png" />
+    <BlendEmbeddedFont Include="Fonts\SegoeWP-Bold.ttf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SegoeWP.ttf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <Resource Include="house builder_Images\door_icon_toolbar.png" />
+    <Resource Include="house builder_Images\generic_icon_toolbar.png" />
+    <Resource Include="house builder_Images\left_arrow_hover.png" />
+    <Resource Include="house builder_Images\light_icon_toolbar.png" />
+    <Resource Include="house builder_Images\right_arrow_hover.png" />
+    <Resource Include="house builder_Images\subtoolbar.png" />
+    <Resource Include="house builder_Images\toolbar_right.png" />
+    <Resource Include="house builder_Images\window_icon_toolbar.png" />
+    <Resource Include="Shaders\ModelPS.ps" />
+    <Content Include="Shaders\ModelVS.fx" />
+    <Resource Include="Shaders\ModelVS.vs" />
+  </ItemGroup>
+  <ItemGroup>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-Bold.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-BoldItalic.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-Italic.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-Regular.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-Thin.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-ThinItalic.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-Light.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\SohoGothicPro-LightItalic.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <Resource Include="house builder wires_Images\Image.png" />
+    <Resource Include="house builder_Images\archetype.png" />
+    <Resource Include="house builder_Images\bg.jpg" />
+    <Resource Include="house builder_Images\Layer 1 copy.png" />
+    <Resource Include="house builder_Images\Layer 10.png" />
+    <Resource Include="house builder_Images\Layer 11.png" />
+    <Resource Include="house builder_Images\Layer 12 copy 2.png" />
+    <Resource Include="house builder_Images\Layer 12 copy 4.png" />
+    <Resource Include="house builder_Images\Layer 12.png" />
+    <Resource Include="house builder_Images\Layer 15.png" />
+    <Resource Include="house builder_Images\Layer 16.png" />
+    <Resource Include="house builder_Images\Layer 4.png" />
+    <Resource Include="house builder_Images\Layer 5.png" />
+    <Resource Include="house builder_Images\Layer 6.png" />
+    <Resource Include="house builder_Images\Layer 7.png" />
+    <Resource Include="house builder_Images\Layer 8.png" />
+    <Resource Include="house builder_Images\Layer 9.png" />
+    <Resource Include="house builder_Images\left_arrow.png" />
+    <Resource Include="house builder_Images\logo.png" />
+    <Resource Include="house builder_Images\right_arrow.png" />
+    <Resource Include="house builder_Images\Vector Smart Object %28Layer Mask%29.png" />
+    <Resource Include="house builder_Images\Vector Smart Object %28Layer Mask%291.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy %28Layer Mask%29.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 2 %28Layer Mask%29.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 2.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 3 %28Layer Mask%29.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 3.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 4.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 5.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy 6.png" />
+    <Resource Include="house builder_Images\Vector Smart Object copy.png" />
+    <Resource Include="house builder_Images\Vector Smart Object.png" />
+    <Resource Include="house builder_Images\Vector Smart Object1.png" />
+    <Resource Include="house builder_Images\Vector Smart Object10.png" />
+    <Resource Include="house builder_Images\Vector Smart Object11.png" />
+    <Resource Include="house builder_Images\Vector Smart Object12.png" />
+    <Resource Include="house builder_Images\Vector Smart Object13.png" />
+    <Resource Include="house builder_Images\Vector Smart Object2.png" />
+    <Resource Include="house builder_Images\Vector Smart Object3.png" />
+    <Resource Include="house builder_Images\Vector Smart Object4.png" />
+    <Resource Include="house builder_Images\Vector Smart Object5.png" />
+    <Resource Include="house builder_Images\Vector Smart Object6.png" />
+    <Resource Include="house builder_Images\Vector Smart Object7.png" />
+    <Resource Include="house builder_Images\Vector Smart Object8.png" />
+    <Resource Include="house builder_Images\Vector Smart Object9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="house builder_Images\bg_overlay.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\A3D\A3D\A3D.csproj">
+      <Project>{5E041EC5-D5EC-4EE7-BDD2-7D36F3A452F0}</Project>
+      <Name>A3D</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\Silverlight\$(SilverlightVersion)\Microsoft.Silverlight.CSharp.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{A1591282-1198-4647-A2B1-27E5FF5F6F3B}">
+        <SilverlightProjectProperties />
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\Expression\Blend\Silverlight\v5.0\Microsoft.Expression.Blend.Silverlight.targets" />
+  <!--<Import Project="$(MSBuildExtensionsPath)\Microsoft\Expression\Blend\Silverlight\v4.0\Microsoft.Expression.Blend.Silverlight.targets" />-->
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+	     Other similar extension points exist, see Microsoft.Common.targets.
+	<Target Name="BeforeBuild">
+	</Target>
+	<Target Name="AfterBuild">
+	</Target>
+	-->
+</Project>

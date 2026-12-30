@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "HouseBuilderSite", "HouseBuilderSite\", "{E581DE25-7AFB-428D-84EC-6CA0CF1A48FC}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+		Debug.AspNetCompiler.VirtualPath = "/HouseBuilderSite"
+		Debug.AspNetCompiler.PhysicalPath = "HouseBuilderSite\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\HouseBuilderSite\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/HouseBuilderSite"
+		Release.AspNetCompiler.PhysicalPath = "HouseBuilderSite\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\HouseBuilderSite\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "50520"
+		ProjOutputReferences = "{3c887375-d759-4647-b04e-142e1021715f}|ClientBin|false;"
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HouseBuilder", "HouseBuilder\HouseBuilder.csproj", "{3C887375-D759-4647-B04E-142E1021715F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A3D", "A3D\A3D\A3D.csproj", "{5E041EC5-D5EC-4EE7-BDD2-7D36F3A452F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeshMender", "A3D\MeshMender\MeshMender.csproj", "{C412A733-4818-4510-A0F6-980AAEC9BDFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pina", "Pina\Pina\Pina.csproj", "{6AB0DF65-BDE8-4BF4-B5AB-500EC0BC1CF5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lib", "Lib", "{988BE9DB-DDFD-4976-98AC-96D313B0C3CD}"
+	ProjectSection(SolutionItems) = preProject
+		Lib\Microsoft.Xna.Framework.Math.dll = Lib\Microsoft.Xna.Framework.Math.dll
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E581DE25-7AFB-428D-84EC-6CA0CF1A48FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E581DE25-7AFB-428D-84EC-6CA0CF1A48FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E581DE25-7AFB-428D-84EC-6CA0CF1A48FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E581DE25-7AFB-428D-84EC-6CA0CF1A48FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C887375-D759-4647-B04E-142E1021715F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C887375-D759-4647-B04E-142E1021715F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C887375-D759-4647-B04E-142E1021715F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C887375-D759-4647-B04E-142E1021715F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E041EC5-D5EC-4EE7-BDD2-7D36F3A452F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E041EC5-D5EC-4EE7-BDD2-7D36F3A452F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E041EC5-D5EC-4EE7-BDD2-7D36F3A452F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E041EC5-D5EC-4EE7-BDD2-7D36F3A452F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C412A733-4818-4510-A0F6-980AAEC9BDFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C412A733-4818-4510-A0F6-980AAEC9BDFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C412A733-4818-4510-A0F6-980AAEC9BDFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C412A733-4818-4510-A0F6-980AAEC9BDFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AB0DF65-BDE8-4BF4-B5AB-500EC0BC1CF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AB0DF65-BDE8-4BF4-B5AB-500EC0BC1CF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AB0DF65-BDE8-4BF4-B5AB-500EC0BC1CF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AB0DF65-BDE8-4BF4-B5AB-500EC0BC1CF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

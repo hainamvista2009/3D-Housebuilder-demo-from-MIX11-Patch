@@ -1,0 +1,1260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Eric Anderson</author>
+      <authoring_tool>OpenCOLLADA2011 x64</authoring_tool>
+      <comments>
+			ColladaMaya export options: 
+			bakeTransforms=1;relativePaths=1;copyTextures=1;exportTriangles=1;exportCgfxFileReferences=1;
+			isSampling=0;curveConstrainSampling=0;removeStaticCurves=1;exportPolygonMeshes=1;exportLights=1;
+			exportCameras=1;exportJointsAndSkin=1;exportAnimations=1;exportInvisibleNodes=0;exportDefaultCameras=0;
+			exportTexCoords=1;exportNormals=1;exportNormalsPerVertex=1;exportVertexColors=1;exportVertexColorsPerVertex=1;
+			exportTexTangents=0;exportTangents=0;exportReferencedMaterials=0;exportMaterialsOnly=0;
+			exportXRefs=1;dereferenceXRefs=1;exportCameraAsLookat=0;cameraXFov=0;cameraYFov=1;doublePrecision=0
+		</comments>
+      <source_data>file:///C:/Users/Eric%20Anderson/Documents/maya/projects/default/untitled</source_data>
+    </contributor>
+    <created>2011-03-30T13:41:51</created>
+    <modified>2011-03-30T13:41:51</modified>
+    <unit name="centimeter" meter="0.01"/>
+    <up_axis>Y_UP</up_axis>
+  </asset>
+  <library_materials>
+    <material id="lambert1" name="lambert1">
+      <instance_effect url="#lambert1-fx"/>
+    </material>
+    <material id="lambert1_1" name="lambert1_1">
+      <instance_effect url="#lambert1-fx_1"/>
+    </material>
+    <material id="lambert1_1_1" name="lambert1_1_1">
+      <instance_effect url="#lambert1-fx_1_1"/>
+    </material>
+    <material id="lambert11" name="lambert11">
+      <instance_effect url="#lambert11-fx"/>
+    </material>
+    <material id="lambert9" name="lambert9">
+      <instance_effect url="#lambert9-fx"/>
+    </material>
+    <material id="lambert10" name="lambert10">
+      <instance_effect url="#lambert10-fx"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="lambert1-fx">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.4 0.4 0.4 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert10-fx">
+      <profile_COMMON>
+        <newparam sid="GarageDoor_initialShadingGroup_pCube15_fnbake1-surface">
+          <surface type="2D">
+            <init_from>GarageDoor_initialShadingGroup_pCube15_fnbake1</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="GarageDoor_initialShadingGroup_pCube15_fnbake1-sampler">
+          <sampler2D>
+            <source>GarageDoor_initialShadingGroup_pCube15_fnbake1-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <texture texture="GarageDoor_initialShadingGroup_pCube15_fnbake1-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.5 0.5 0.5 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert11-fx">
+      <profile_COMMON>
+        <newparam sid="GarageDoor_initialShadingGroup_pCube13_fnbake1-surface">
+          <surface type="2D">
+            <init_from>GarageDoor_initialShadingGroup_pCube13_fnbake1</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="GarageDoor_initialShadingGroup_pCube13_fnbake1-sampler">
+          <sampler2D>
+            <source>GarageDoor_initialShadingGroup_pCube13_fnbake1-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <texture texture="GarageDoor_initialShadingGroup_pCube13_fnbake1-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.5 0.5 0.5 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert1-fx_1">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.4 0.4 0.4 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert1-fx_1_1">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.4 0.4 0.4 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lambert9-fx">
+      <profile_COMMON>
+        <newparam sid="GarageDoor_initialShadingGroup_pCube14_fnbake1-surface">
+          <surface type="2D">
+            <init_from>GarageDoor_initialShadingGroup_pCube14_fnbake1</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="GarageDoor_initialShadingGroup_pCube14_fnbake1-sampler">
+          <sampler2D>
+            <source>GarageDoor_initialShadingGroup_pCube14_fnbake1-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <texture texture="GarageDoor_initialShadingGroup_pCube14_fnbake1-sampler" texcoord="TEX0">
+                <extra>
+                  <technique profile="OpenCOLLADAMaya">
+                    <blend_mode>NONE</blend_mode>
+                    <coverageU>1</coverageU>
+                    <coverageV>1</coverageV>
+                    <fast>0</fast>
+                    <mirrorU>0</mirrorU>
+                    <mirrorV>0</mirrorV>
+                    <noiseU>0</noiseU>
+                    <noiseV>0</noiseV>
+                    <offsetU>0</offsetU>
+                    <offsetV>0</offsetV>
+                    <repeatU>1</repeatU>
+                    <repeatV>1</repeatV>
+                    <rotateFrame>0</rotateFrame>
+                    <rotateUV>0</rotateUV>
+                    <stagger>0</stagger>
+                    <translateFrameU>0</translateFrameU>
+                    <translateFrameV>0</translateFrameV>
+                    <wrapU>1</wrapU>
+                    <wrapV>1</wrapV>
+                  </technique>
+                </extra>
+              </texture>
+            </emission>
+            <ambient>
+              <color>0 0 0 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.5 0.5 0.5 1</color>
+            </diffuse>
+            <transparent opaque="RGB_ZERO">
+              <color>0 0 0 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images>
+    <image id="GarageDoor_initialShadingGroup_pCube13_fnbake1" name="GarageDoor_initialShadingGroup_pCube13_fnbake1">
+      <init_from>./GarageDoor-initialShadingGroup-pCube13.jpg</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>GarageDoor_initialShadingGroup_pCube13_fnbake1</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+    <image id="GarageDoor_initialShadingGroup_pCube14_fnbake1" name="GarageDoor_initialShadingGroup_pCube14_fnbake1">
+      <init_from>./GarageDoor-initialShadingGroup-pCube14.jpg</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>GarageDoor_initialShadingGroup_pCube14_fnbake1</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+    <image id="GarageDoor_initialShadingGroup_pCube15_fnbake1" name="GarageDoor_initialShadingGroup_pCube15_fnbake1">
+      <init_from>./GarageDoor-initialShadingGroup-pCube15.jpg</init_from>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <dgnode_type>kFile</dgnode_type>
+          <image_sequence>0</image_sequence>
+          <originalMayaNodeId>GarageDoor_initialShadingGroup_pCube15_fnbake1</originalMayaNodeId>
+        </technique>
+      </extra>
+    </image>
+  </library_images>
+  <library_geometries>
+    <geometry id="pCubeShape13" name="pCubeShape13">
+      <mesh>
+        <source id="pCubeShape13-positions" name="pCubeShape13-positions">
+          <float_array id="pCubeShape13-positions-array" count="24">-1.611278 -1.187837 -0.043998 -1.611278 -1.187837 0.047705 -1.611278 1.187837 -0.043998 -1.611278 1.187837 0.047705 1.611278 1.187837 -0.043998 1.611278 1.187837 0.047705 1.611278 -1.187837 -0.043998 1.611278 -1.187837 0.047705</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape13-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape13-normals" name="pCubeShape13-normals">
+          <float_array id="pCubeShape13-normals-array" count="108">-1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape13-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape13-pCubeShape13-pCubeShape13-pCubeShape13-map1" name="pCubeShape13-pCubeShape13-pCubeShape13-pCubeShape13-map1">
+          <float_array id="pCubeShape13-pCubeShape13-pCubeShape13-pCubeShape13-map1-array" count="16">0 0 0 0 0 1 0 1 1 1 1 1 1 0 1 0</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape13-pCubeShape13-pCubeShape13-pCubeShape13-map1-array" count="8" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape13-vertices" name="pCubeShape13-vertices">
+          <input semantic="POSITION" source="#pCubeShape13-positions"/>
+        </vertices>
+        <triangles material="lambert11SG" count="12">
+          <input semantic="VERTEX" source="#pCubeShape13-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape13-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape13-pCubeShape13-pCubeShape13-pCubeShape13-map1" offset="2" set="0"/>
+          <p>0 0 0 1 1 1 2 2 3 2 3 3 1 4 1 3 5 2 2 6 3 3 7 2 4 8 5 4 9 5 3 10 2 5 11 4 4 12 5 5 13 4 6 14 7 6 15 7 5 16 4 7 17 6 6 18 7 7 19 6 0 20 0 0 21 0 7 22 6 1 23 1 1 24 1 7 25 6 3 26 2 3 27 2 7 28 6 5 29 4 6 30 7 0 31 0 4 32 5 4 33 5 0 34 0 2 35 3</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape13</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape14" name="pCubeShape14">
+      <mesh>
+        <source id="pCubeShape14-positions" name="pCubeShape14-positions">
+          <float_array id="pCubeShape14-positions-array" count="48">-1.611277 -1.187837 0.03837 -1.611277 -1.187837 0.130074 -1.611277 1.187837 0.03837 -1.611277 1.187837 0.130074 1.611278 1.187837 0.03837 1.611278 1.187837 0.130074 1.611278 -1.187837 0.03837 1.611278 -1.187837 0.130074 -1.581433 -1.154197 0.03837 -1.581433 -1.154197 0.130074 -1.581433 1.154197 0.130074 -1.581433 1.154197 0.03837 1.581434 1.154197 0.130074 1.581434 1.154197 0.03837 1.581434 -1.154197 0.130074 1.581434 -1.154197 0.03837</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape14-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape14-normals" name="pCubeShape14-normals">
+          <float_array id="pCubeShape14-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape14-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape14-pCubeShape14-pCubeShape14-pCubeShape14-map1" name="pCubeShape14-pCubeShape14-pCubeShape14-pCubeShape14-map1">
+          <float_array id="pCubeShape14-pCubeShape14-pCubeShape14-pCubeShape14-map1-array" count="96">0.337735 0.699039 0.337735 0.50648 0.52484 0.50648 0.52484 0.699039 0.728726 0.50648 0.921285 0.50648 0.921285 0.998008 0.728726 0.998008 0.144966 0.699039 0.144966 0.50648 0.332071 0.50648 0.332071 0.699039 0.530503 0.50648 0.723062 0.50648 0.723062 0.998008 0.530503 0.998008 0.194397 0.895283 0.001839 0.895283 0.001839 0.702724 0.194397 0.702724 0.001839 0.502796 0.001839 0.001992 0.194398 0.001992 0.194398 0.502796 0.39428 0.895283 0.201722 0.895283 0.201722 0.702724 0.39428 0.702724 0.201722 0.502796 0.201722 0.001992 0.394281 0.001992 0.394281 0.502796 0.401424 0.001992 0.593983 0.001992 0.591256 0.00663 0.404151 0.00663 0.593983 0.502796 0.591256 0.498158 0.401424 0.502796 0.404151 0.498158 0.793686 0.502796 0.601127 0.502796 0.603854 0.498158 0.790959 0.498158 0.601127 0.001992 0.603854 0.00663 0.793686 0.001992 0.790959 0.00663</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape14-pCubeShape14-pCubeShape14-pCubeShape14-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape14-vertices" name="pCubeShape14-vertices">
+          <input semantic="POSITION" source="#pCubeShape14-positions"/>
+        </vertices>
+        <triangles material="lambert9SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape14-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape14-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape14-pCubeShape14-pCubeShape14-pCubeShape14-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape14</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape15" name="pCubeShape15">
+      <mesh>
+        <source id="pCubeShape15-positions" name="pCubeShape15-positions">
+          <float_array id="pCubeShape15-positions-array" count="48">-1.455926 0.298061 0.040517 -1.455926 0.298061 0.076453 -1.455926 0.607085 0.040517 -1.455926 0.607085 0.076453 -0.646207 0.607085 0.040517 -0.646207 0.607085 0.076453 -0.646207 0.298061 0.040517 -0.646207 0.298061 0.076453 -1.41994 0.338625 0.040517 -1.41994 0.338625 0.076453 -1.41994 0.566521 0.076453 -1.41994 0.566521 0.040517 -0.682194 0.566521 0.076453 -0.682194 0.566521 0.040517 -0.682194 0.338625 0.076453 -0.682194 0.338625 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape15-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape15-normals" name="pCubeShape15-normals">
+          <float_array id="pCubeShape15-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape15-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape15-pCubeShape15-pCubeShape15-pCubeShape15-map1" name="pCubeShape15-pCubeShape15-pCubeShape15-pCubeShape15-map1">
+          <float_array id="pCubeShape15-pCubeShape15-pCubeShape15-pCubeShape15-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape15-pCubeShape15-pCubeShape15-pCubeShape15-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape15-vertices" name="pCubeShape15-vertices">
+          <input semantic="POSITION" source="#pCubeShape15-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape15-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape15-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape15-pCubeShape15-pCubeShape15-pCubeShape15-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape15</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape16" name="pCubeShape16">
+      <mesh>
+        <source id="pCubeShape16-positions" name="pCubeShape16-positions">
+          <float_array id="pCubeShape16-positions-array" count="48">-0.375161 0.298061 0.040517 -0.375161 0.298061 0.076453 -0.375161 0.607085 0.040517 -0.375161 0.607085 0.076453 0.434558 0.607085 0.040517 0.434558 0.607085 0.076453 0.434558 0.298061 0.040517 0.434558 0.298061 0.076453 -0.339175 0.338625 0.040517 -0.339175 0.338625 0.076453 -0.339175 0.566521 0.076453 -0.339175 0.566521 0.040517 0.398572 0.566521 0.076453 0.398572 0.566521 0.040517 0.398572 0.338625 0.076453 0.398572 0.338625 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape16-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape16-normals" name="pCubeShape16-normals">
+          <float_array id="pCubeShape16-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape16-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape16-pCubeShape16-pCubeShape16-pCubeShape16-map1" name="pCubeShape16-pCubeShape16-pCubeShape16-pCubeShape16-map1">
+          <float_array id="pCubeShape16-pCubeShape16-pCubeShape16-pCubeShape16-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape16-pCubeShape16-pCubeShape16-pCubeShape16-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape16-vertices" name="pCubeShape16-vertices">
+          <input semantic="POSITION" source="#pCubeShape16-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape16-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape16-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape16-pCubeShape16-pCubeShape16-pCubeShape16-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape16</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape17" name="pCubeShape17">
+      <mesh>
+        <source id="pCubeShape17-positions" name="pCubeShape17-positions">
+          <float_array id="pCubeShape17-positions-array" count="48">0.680607 0.298061 0.040517 0.680607 0.298061 0.076453 0.680607 0.607085 0.040517 0.680607 0.607085 0.076453 1.490326 0.607085 0.040517 1.490326 0.607085 0.076453 1.490326 0.298061 0.040517 1.490326 0.298061 0.076453 0.716593 0.338625 0.040517 0.716593 0.338625 0.076453 0.716593 0.566521 0.076453 0.716593 0.566521 0.040517 1.45434 0.566521 0.076453 1.45434 0.566521 0.040517 1.45434 0.338625 0.076453 1.45434 0.338625 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape17-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape17-normals" name="pCubeShape17-normals">
+          <float_array id="pCubeShape17-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape17-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape17-pCubeShape17-pCubeShape17-pCubeShape17-map1" name="pCubeShape17-pCubeShape17-pCubeShape17-pCubeShape17-map1">
+          <float_array id="pCubeShape17-pCubeShape17-pCubeShape17-pCubeShape17-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape17-pCubeShape17-pCubeShape17-pCubeShape17-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape17-vertices" name="pCubeShape17-vertices">
+          <input semantic="POSITION" source="#pCubeShape17-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape17-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape17-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape17-pCubeShape17-pCubeShape17-pCubeShape17-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape17</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape18" name="pCubeShape18">
+      <mesh>
+        <source id="pCubeShape18-positions" name="pCubeShape18-positions">
+          <float_array id="pCubeShape18-positions-array" count="48">-1.455926 -0.092774 0.040517 -1.455926 -0.092774 0.076453 -1.455926 0.216249 0.040517 -1.455926 0.216249 0.076453 -0.646207 0.216249 0.040517 -0.646207 0.216249 0.076453 -0.646207 -0.092774 0.040517 -0.646207 -0.092774 0.076453 -1.41994 -0.05221 0.040517 -1.41994 -0.05221 0.076453 -1.41994 0.175685 0.076453 -1.41994 0.175685 0.040517 -0.682194 0.175685 0.076453 -0.682194 0.175685 0.040517 -0.682194 -0.05221 0.076453 -0.682194 -0.05221 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape18-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape18-normals" name="pCubeShape18-normals">
+          <float_array id="pCubeShape18-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape18-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape18-pCubeShape18-pCubeShape18-pCubeShape18-map1" name="pCubeShape18-pCubeShape18-pCubeShape18-pCubeShape18-map1">
+          <float_array id="pCubeShape18-pCubeShape18-pCubeShape18-pCubeShape18-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape18-pCubeShape18-pCubeShape18-pCubeShape18-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape18-vertices" name="pCubeShape18-vertices">
+          <input semantic="POSITION" source="#pCubeShape18-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape18-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape18-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape18-pCubeShape18-pCubeShape18-pCubeShape18-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape18</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape19" name="pCubeShape19">
+      <mesh>
+        <source id="pCubeShape19-positions" name="pCubeShape19-positions">
+          <float_array id="pCubeShape19-positions-array" count="48">-0.375161 -0.092774 0.040517 -0.375161 -0.092774 0.076453 -0.375161 0.216249 0.040517 -0.375161 0.216249 0.076453 0.434558 0.216249 0.040517 0.434558 0.216249 0.076453 0.434558 -0.092774 0.040517 0.434558 -0.092774 0.076453 -0.339175 -0.05221 0.040517 -0.339175 -0.05221 0.076453 -0.339175 0.175685 0.076453 -0.339175 0.175685 0.040517 0.398572 0.175685 0.076453 0.398572 0.175685 0.040517 0.398572 -0.05221 0.076453 0.398572 -0.05221 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape19-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape19-normals" name="pCubeShape19-normals">
+          <float_array id="pCubeShape19-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape19-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape19-pCubeShape19-pCubeShape19-pCubeShape19-map1" name="pCubeShape19-pCubeShape19-pCubeShape19-pCubeShape19-map1">
+          <float_array id="pCubeShape19-pCubeShape19-pCubeShape19-pCubeShape19-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape19-pCubeShape19-pCubeShape19-pCubeShape19-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape19-vertices" name="pCubeShape19-vertices">
+          <input semantic="POSITION" source="#pCubeShape19-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape19-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape19-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape19-pCubeShape19-pCubeShape19-pCubeShape19-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape19</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape20" name="pCubeShape20">
+      <mesh>
+        <source id="pCubeShape20-positions" name="pCubeShape20-positions">
+          <float_array id="pCubeShape20-positions-array" count="48">0.680607 -0.092774 0.040517 0.680607 -0.092774 0.076453 0.680607 0.216249 0.040517 0.680607 0.216249 0.076453 1.490326 0.216249 0.040517 1.490326 0.216249 0.076453 1.490326 -0.092774 0.040517 1.490326 -0.092774 0.076453 0.716593 -0.05221 0.040517 0.716593 -0.05221 0.076453 0.716593 0.175685 0.076453 0.716593 0.175685 0.040517 1.45434 0.175685 0.076453 1.45434 0.175685 0.040517 1.45434 -0.05221 0.076453 1.45434 -0.05221 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape20-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape20-normals" name="pCubeShape20-normals">
+          <float_array id="pCubeShape20-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape20-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape20-pCubeShape20-pCubeShape20-pCubeShape20-map1" name="pCubeShape20-pCubeShape20-pCubeShape20-pCubeShape20-map1">
+          <float_array id="pCubeShape20-pCubeShape20-pCubeShape20-pCubeShape20-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape20-pCubeShape20-pCubeShape20-pCubeShape20-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape20-vertices" name="pCubeShape20-vertices">
+          <input semantic="POSITION" source="#pCubeShape20-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape20-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape20-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape20-pCubeShape20-pCubeShape20-pCubeShape20-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape20</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape21" name="pCubeShape21">
+      <mesh>
+        <source id="pCubeShape21-positions" name="pCubeShape21-positions">
+          <float_array id="pCubeShape21-positions-array" count="48">-1.455926 -0.486287 0.040517 -1.455926 -0.486287 0.076453 -1.455926 -0.177264 0.040517 -1.455926 -0.177264 0.076453 -0.646207 -0.177264 0.040517 -0.646207 -0.177264 0.076453 -0.646207 -0.486287 0.040517 -0.646207 -0.486287 0.076453 -1.41994 -0.445723 0.040517 -1.41994 -0.445723 0.076453 -1.41994 -0.217828 0.076453 -1.41994 -0.217828 0.040517 -0.682194 -0.217828 0.076453 -0.682194 -0.217828 0.040517 -0.682194 -0.445723 0.076453 -0.682194 -0.445723 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape21-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape21-normals" name="pCubeShape21-normals">
+          <float_array id="pCubeShape21-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape21-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape21-pCubeShape21-pCubeShape21-pCubeShape21-map1" name="pCubeShape21-pCubeShape21-pCubeShape21-pCubeShape21-map1">
+          <float_array id="pCubeShape21-pCubeShape21-pCubeShape21-pCubeShape21-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape21-pCubeShape21-pCubeShape21-pCubeShape21-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape21-vertices" name="pCubeShape21-vertices">
+          <input semantic="POSITION" source="#pCubeShape21-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape21-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape21-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape21-pCubeShape21-pCubeShape21-pCubeShape21-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape21</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape22" name="pCubeShape22">
+      <mesh>
+        <source id="pCubeShape22-positions" name="pCubeShape22-positions">
+          <float_array id="pCubeShape22-positions-array" count="48">-0.375161 -0.486287 0.040517 -0.375161 -0.486287 0.076453 -0.375161 -0.177264 0.040517 -0.375161 -0.177264 0.076453 0.434558 -0.177264 0.040517 0.434558 -0.177264 0.076453 0.434558 -0.486287 0.040517 0.434558 -0.486287 0.076453 -0.339175 -0.445723 0.040517 -0.339175 -0.445723 0.076453 -0.339175 -0.217828 0.076453 -0.339175 -0.217828 0.040517 0.398572 -0.217828 0.076453 0.398572 -0.217828 0.040517 0.398572 -0.445723 0.076453 0.398572 -0.445723 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape22-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape22-normals" name="pCubeShape22-normals">
+          <float_array id="pCubeShape22-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape22-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape22-pCubeShape22-pCubeShape22-pCubeShape22-map1" name="pCubeShape22-pCubeShape22-pCubeShape22-pCubeShape22-map1">
+          <float_array id="pCubeShape22-pCubeShape22-pCubeShape22-pCubeShape22-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape22-pCubeShape22-pCubeShape22-pCubeShape22-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape22-vertices" name="pCubeShape22-vertices">
+          <input semantic="POSITION" source="#pCubeShape22-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape22-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape22-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape22-pCubeShape22-pCubeShape22-pCubeShape22-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape22</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape23" name="pCubeShape23">
+      <mesh>
+        <source id="pCubeShape23-positions" name="pCubeShape23-positions">
+          <float_array id="pCubeShape23-positions-array" count="48">0.680607 -0.486287 0.040517 0.680607 -0.486287 0.076453 0.680607 -0.177264 0.040517 0.680607 -0.177264 0.076453 1.490326 -0.177264 0.040517 1.490326 -0.177264 0.076453 1.490326 -0.486287 0.040517 1.490326 -0.486287 0.076453 0.716593 -0.445723 0.040517 0.716593 -0.445723 0.076453 0.716593 -0.217828 0.076453 0.716593 -0.217828 0.040517 1.45434 -0.217828 0.076453 1.45434 -0.217828 0.040517 1.45434 -0.445723 0.076453 1.45434 -0.445723 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape23-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape23-normals" name="pCubeShape23-normals">
+          <float_array id="pCubeShape23-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape23-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape23-pCubeShape23-pCubeShape23-pCubeShape23-map1" name="pCubeShape23-pCubeShape23-pCubeShape23-pCubeShape23-map1">
+          <float_array id="pCubeShape23-pCubeShape23-pCubeShape23-pCubeShape23-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape23-pCubeShape23-pCubeShape23-pCubeShape23-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape23-vertices" name="pCubeShape23-vertices">
+          <input semantic="POSITION" source="#pCubeShape23-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape23-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape23-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape23-pCubeShape23-pCubeShape23-pCubeShape23-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape23</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape24" name="pCubeShape24">
+      <mesh>
+        <source id="pCubeShape24-positions" name="pCubeShape24-positions">
+          <float_array id="pCubeShape24-positions-array" count="48">-1.455926 -0.897687 0.040517 -1.455926 -0.897687 0.076453 -1.455926 -0.588664 0.040517 -1.455926 -0.588664 0.076453 -0.646207 -0.588664 0.040517 -0.646207 -0.588664 0.076453 -0.646207 -0.897687 0.040517 -0.646207 -0.897687 0.076453 -1.41994 -0.857123 0.040517 -1.41994 -0.857123 0.076453 -1.41994 -0.629228 0.076453 -1.41994 -0.629228 0.040517 -0.682194 -0.629228 0.076453 -0.682194 -0.629228 0.040517 -0.682194 -0.857123 0.076453 -0.682194 -0.857123 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape24-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape24-normals" name="pCubeShape24-normals">
+          <float_array id="pCubeShape24-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape24-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape24-pCubeShape24-pCubeShape24-pCubeShape24-map1" name="pCubeShape24-pCubeShape24-pCubeShape24-pCubeShape24-map1">
+          <float_array id="pCubeShape24-pCubeShape24-pCubeShape24-pCubeShape24-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape24-pCubeShape24-pCubeShape24-pCubeShape24-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape24-vertices" name="pCubeShape24-vertices">
+          <input semantic="POSITION" source="#pCubeShape24-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape24-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape24-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape24-pCubeShape24-pCubeShape24-pCubeShape24-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape24</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape25" name="pCubeShape25">
+      <mesh>
+        <source id="pCubeShape25-positions" name="pCubeShape25-positions">
+          <float_array id="pCubeShape25-positions-array" count="48">-0.375161 -0.897687 0.040517 -0.375161 -0.897687 0.076453 -0.375161 -0.588664 0.040517 -0.375161 -0.588664 0.076453 0.434558 -0.588664 0.040517 0.434558 -0.588664 0.076453 0.434558 -0.897687 0.040517 0.434558 -0.897687 0.076453 -0.339175 -0.857123 0.040517 -0.339175 -0.857123 0.076453 -0.339175 -0.629228 0.076453 -0.339175 -0.629228 0.040517 0.398572 -0.629228 0.076453 0.398572 -0.629228 0.040517 0.398572 -0.857123 0.076453 0.398572 -0.857123 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape25-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape25-normals" name="pCubeShape25-normals">
+          <float_array id="pCubeShape25-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape25-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape25-pCubeShape25-pCubeShape25-pCubeShape25-map1" name="pCubeShape25-pCubeShape25-pCubeShape25-pCubeShape25-map1">
+          <float_array id="pCubeShape25-pCubeShape25-pCubeShape25-pCubeShape25-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape25-pCubeShape25-pCubeShape25-pCubeShape25-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape25-vertices" name="pCubeShape25-vertices">
+          <input semantic="POSITION" source="#pCubeShape25-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape25-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape25-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape25-pCubeShape25-pCubeShape25-pCubeShape25-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape25</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+    <geometry id="pCubeShape26" name="pCubeShape26">
+      <mesh>
+        <source id="pCubeShape26-positions" name="pCubeShape26-positions">
+          <float_array id="pCubeShape26-positions-array" count="48">0.680607 -0.897687 0.040517 0.680607 -0.897687 0.076453 0.680607 -0.588664 0.040517 0.680607 -0.588664 0.076453 1.490326 -0.588664 0.040517 1.490326 -0.588664 0.076453 1.490326 -0.897687 0.040517 1.490326 -0.897687 0.076453 0.716593 -0.857123 0.040517 0.716593 -0.857123 0.076453 0.716593 -0.629228 0.076453 0.716593 -0.629228 0.040517 1.45434 -0.629228 0.076453 1.45434 -0.629228 0.040517 1.45434 -0.857123 0.076453 1.45434 -0.857123 0.040517</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape26-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape26-normals" name="pCubeShape26-normals">
+          <float_array id="pCubeShape26-normals-array" count="288">1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 -1</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape26-normals-array" count="96" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="pCubeShape26-pCubeShape26-pCubeShape26-pCubeShape26-map1" name="pCubeShape26-pCubeShape26-pCubeShape26-pCubeShape26-map1">
+          <float_array id="pCubeShape26-pCubeShape26-pCubeShape26-pCubeShape26-map1-array" count="96">0.001883 0.498113 0.001883 0.001992 0.041353 0.001992 0.041353 0.498113 0.048133 0.498113 0.048133 0.001992 0.293109 0.001992 0.293109 0.498113 0.300572 0.498113 0.300572 0.001992 0.340042 0.001992 0.340042 0.498113 0.346638 0.498113 0.346638 0.001992 0.591614 0.001992 0.591614 0.498113 0.652597 0.498113 0.599077 0.498113 0.599077 0.001992 0.652597 0.001992 0.928758 0.498113 0.659884 0.498113 0.659884 0.001992 0.928758 0.001992 0.943559 0.998008 0.890039 0.998008 0.890039 0.501887 0.943559 0.501887 0.884239 0.998008 0.615364 0.998008 0.615364 0.501887 0.884239 0.501887 0.556044 0.501887 0.609564 0.501887 0.602538 0.513836 0.563069 0.513836 0.609564 0.770761 0.602538 0.758812 0.556044 0.770761 0.563069 0.758812 0.550243 0.770761 0.496723 0.770761 0.503748 0.758812 0.543218 0.758812 0.496723 0.501887 0.503748 0.513836 0.550243 0.501887 0.543218 0.513836</float_array>
+          <technique_common>
+            <accessor source="#pCubeShape26-pCubeShape26-pCubeShape26-pCubeShape26-map1-array" count="48" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="pCubeShape26-vertices" name="pCubeShape26-vertices">
+          <input semantic="POSITION" source="#pCubeShape26-positions"/>
+        </vertices>
+        <triangles material="lambert10SG" count="32">
+          <input semantic="VERTEX" source="#pCubeShape26-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#pCubeShape26-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#pCubeShape26-pCubeShape26-pCubeShape26-pCubeShape26-map1" offset="2" set="0"/>
+          <p>8 0 0 11 1 3 9 2 1 9 3 1 11 4 3 10 5 2 11 6 4 13 7 7 10 8 5 10 9 5 13 10 7 12 11 6 13 12 8 15 13 11 12 14 9 12 15 9 15 16 11 14 17 10 15 18 12 8 19 15 14 20 13 14 21 13 8 22 15 9 23 14 0 24 16 1 25 19 2 26 17 2 27 17 1 28 19 3 29 18 2 30 20 3 31 23 4 32 21 4 33 21 3 34 23 5 35 22 4 36 24 5 37 27 6 38 25 6 39 25 5 40 27 7 41 26 6 42 28 7 43 31 0 44 29 0 45 29 7 46 31 1 47 30 1 48 32 9 49 35 3 50 33 3 51 33 9 52 35 10 53 34 2 54 40 11 55 43 0 56 41 0 57 41 11 58 43 8 59 42 3 60 33 10 61 34 5 62 36 5 63 36 10 64 34 12 65 37 4 66 46 13 67 47 2 68 40 2 69 40 13 70 47 11 71 43 5 72 36 12 73 37 7 74 38 7 75 38 12 76 37 14 77 39 6 78 44 15 79 45 4 80 46 4 81 46 15 82 45 13 83 47 7 84 38 14 85 39 1 86 32 1 87 32 14 88 39 9 89 35 0 90 41 8 91 42 6 92 44 6 93 44 8 94 42 15 95 45</p>
+        </triangles>
+      </mesh>
+      <extra>
+        <technique profile="OpenCOLLADAMaya">
+          <originalMayaNodeId>pCubeShape26</originalMayaNodeId>
+          <double_sided>1</double_sided>
+        </technique>
+      </extra>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VisualSceneNode" name="untitled">
+      <node id="GarageDoor" name="GarageDoor" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <node id="pCube13" name="pCube13" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape13">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert11SG" target="#lambert11">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube13</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube14" name="pCube14" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape14">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert9SG" target="#lambert9">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube14</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube15" name="pCube15" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape15">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube15</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube16" name="pCube16" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape16">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube16</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube17" name="pCube17" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape17">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube17</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube18" name="pCube18" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape18">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube18</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube19" name="pCube19" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape19">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube19</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube20" name="pCube20" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape20">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube20</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube21" name="pCube21" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape21">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube21</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube22" name="pCube22" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape22">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube22</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube23" name="pCube23" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape23">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube23</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube24" name="pCube24" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape24">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube24</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube25" name="pCube25" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape25">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube25</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <node id="pCube26" name="pCube26" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <instance_geometry url="#pCubeShape26">
+            <bind_material>
+              <technique_common>
+                <instance_material symbol="lambert10SG" target="#lambert10">
+                  <bind_vertex_input semantic="TEX0" input_semantic="TEXCOORD" input_set="0"/>
+                </instance_material>
+              </technique_common>
+            </bind_material>
+          </instance_geometry>
+          <extra>
+            <technique profile="OpenCOLLADAMaya">
+              <originalMayaNodeId>pCube26</originalMayaNodeId>
+            </technique>
+          </extra>
+        </node>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>GarageDoor</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="tooltip0" name="tooltip0" type="NODE">
+        <matrix sid="transform">1 0 0 -1.712497 0 1 0 1.302318 0 0 1 0 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>tooltip0</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+      <node id="tooltip1" name="tooltip1" type="NODE">
+        <matrix sid="transform">1 0 0 1.712497 0 1 0 1.302318 0 0 1 0 0 0 0 1</matrix>
+        <extra>
+          <technique profile="OpenCOLLADAMaya">
+            <originalMayaNodeId>tooltip1</originalMayaNodeId>
+          </technique>
+        </extra>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VisualSceneNode"/>
+  </scene>
+</COLLADA>
