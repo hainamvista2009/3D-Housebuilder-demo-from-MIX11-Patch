@@ -13,7 +13,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework;
 using System.Windows.Resources;
 using System.IO;
-using Microsoft.Xna.Framework.Silverlight;
+using System.Windows.Graphics;
 /*
 // Only needed temporarily to marshal across threads until graphics resources are thread-safe
 public struct BitmapData
