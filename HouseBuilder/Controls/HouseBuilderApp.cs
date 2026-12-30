@@ -5,6 +5,7 @@ using System.Windows.Controls;
 using Microsoft.Xna.Framework;
 using System.Windows.Input;
 using Microsoft.Xna.Framework.Graphics;
+using System.Windows.Graphics;
 using System.Collections.Generic;
 using HouseBuilder.ViewModels;
 using System.ComponentModel;
@@ -483,7 +484,7 @@ namespace HouseBuilder.Controls
             }
             #endregion
 
-            GraphicsDevice device = e.GraphicsDevice;
+            GraphicsDevice device = GraphicsDeviceManager.Current.GraphicsDevice;
             device.Clear(ClearOptions.Target | ClearOptions.DepthBuffer, Microsoft.Xna.Framework.Color.Transparent, 1.0f, 0);
 
             device.BlendState = BlendState.Opaque;
